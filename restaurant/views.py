@@ -1,5 +1,5 @@
 # from django.http import HttpResponse
-from django.shortcuts import render
+from django.shortcuts import get_object_or_404, render
 from .models import Menu
 from django.core import serializers
 from .models import Booking
@@ -40,7 +40,7 @@ def menu(request):
 
 def display_menu_item(request, pk=None): 
     if pk: 
-        menu_item = Menu.objects.get(pk=pk) 
+        menu_item = get_object_or_404(Menu, pk=pk)
     else: 
         menu_item = "" 
     return render(request, 'menu_item.html', {"menu_item": menu_item}) 

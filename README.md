@@ -25,7 +25,7 @@ It uses SQLite by default. For MySQL, install `mysqlclient` and set `DB_NAME`, `
 | Page | Purpose |
 |---|---|
 | `/` , `/about/` | Start and about pages |
-| `/menu/`, `/menu_item/<id>/` | Menu; add items in the admin at `/admin/` |
+| `/menu/`, `/menu_item/<id>/` | Menu; add items in the admin at `/admin/`. An item named Bruschetta, Greek salad, Grilled fish or Lemon dessert gets a picture |
 | `/book/` | Book a table |
 | `/bookings/` | All bookings |
 
@@ -34,3 +34,5 @@ It uses SQLite by default. For MySQL, install `mysqlclient` and set `DB_NAME`, `
 ```bash
 python manage.py test
 ```
+
+They cover the booking form, the bookings page and the menu item page.
