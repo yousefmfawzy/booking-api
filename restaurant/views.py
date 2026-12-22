@@ -27,7 +27,7 @@ def bookings(request):
     data = request.GET.get('date',datetime.today().date())
     bookings = Booking .objects.all()
     booking_json =  serializers.serialize('json',bookings)
-    print(booking_json) 
+
     return render(request,"bookings.html",{"bookings": booking_json} )
 
 

@@ -34,9 +34,10 @@
 </section>
 
 <!-- Add your code inside the script tags below  -->
+{{ bookings|json_script:"bookings-data" }}
 <script>
 
-  const bookings = JSON.parse('{{ bookings|safe }}');
+  const bookings = JSON.parse(JSON.parse(document.getElementById('bookings-data').textContent));
   console.log(bookings);
   const pretty_json = JSON.stringify(bookings,null,2);
   document.getElementById('bookings').innerText = pretty_json;
